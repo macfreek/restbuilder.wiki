@@ -5,10 +5,9 @@ This is a **test** page. Do not rely on this wiki or fork.
     literal block
     over multiple lines
 
-.. :code-block:: python
+.. code-block:: python
+    :linenos:
 
     if True:
         print("you don't say")
-
-
 
